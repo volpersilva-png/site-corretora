@@ -1,0 +1,182 @@
+:root {
+    --azul: #003366;
+    --branco: #ffffff;
+    --dourado: #c5a059;
+    --cinza-leve: #f4f4f4;
+}
+
+* { margin: 0; padding: 0;
+     box-sizing: border-box
+    }
+
+body { font-family: 'Montserrat', sans-serif;
+     color: #333;
+      line-height: 1.6; 
+    }
+
+.container { max-width: 1100px;
+     margin: 0 auto;
+      padding: 0 20px;
+     }
+
+     /* Estilo da Barra Superior */
+.top-bar {
+    background-color: var(--azul);
+    color: var(--branco);
+    padding: 8px 0;
+    font-size: 0.85rem;
+    border-bottom: 2px solid var(--dourado); /* Toque de dourado */
+}
+
+header {background: var(--branco);
+    padding: 20px 0;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    position: sticky; top: 0; z-index: 100;
+}
+
+nav { display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+}
+
+.flex-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo { font-weight: 700; 
+    color: var(--azul); 
+    font-size: 1.5rem; 
+    letter-spacing: 1px; 
+}
+
+.logo span { color: var(--dourado);
+    font-weight: 300; 
+    }
+
+nav ul { display: flex; list-style: none; }
+nav ul li { margin-left: 25px; }
+nav ul li a { text-decoration: none; color: var(--azul); font-weight: 400; transition: 0.3s; }
+nav ul li a:hover { color: var(--dourado); }
+
+.btn-contato a {
+    background: var(--azul);
+    color: white !important;
+    padding: 10px 20px;
+    border-radius: 5px;
+}
+
+/* Hero Section */
+.hero {
+    height: 80vh;
+    background: linear-gradient(rgba(0,51,102,0.7), rgba(0,51,102,0.7)), 
+                url('https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=1350&q=80') center/cover;
+    display: flex; align-items: center; justify-content: center; text-align: center; color: white;
+}
+
+.hero h1 { font-size:
+     3rem; margin-bottom: 
+     20px; 
+    }
+.hero h1 span { color: 
+    var(--dourado); 
+}
+
+.top-contacts a {
+    color: var(--branco);
+    text-decoration: none;
+    margin-left: 20px;
+    transition: 0.3s;
+}
+
+.top-contacts a:hover {
+    color: var(--dourado);
+}
+
+.cta-gold {
+    display: inline-block;
+    background: var(--dourado);
+    color: white;
+    padding: 15px 35px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    margin-top: 20px;
+    transition: transform 0.3s;
+}
+
+.cta-gold:hover { transform:
+     scale(1.05);
+     }
+
+/* Grid de Imóveis */
+.imoveis { padding:
+     80px 0; 
+    }
+
+.grid-imoveis { display: grid;
+     grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 30px; margin-top: 40px; 
+    
+    }
+
+.card { background: white;
+     border: 1px solid #ddd; 
+     border-radius: 10px; overflow: hidden; 
+     transition: 0.3s; 
+    }
+
+    /* Botão Flutuante do WhatsApp */
+.whatsapp-float {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #25d366;
+    color: #FFF;
+    border-radius: 50px;
+    display: flex;
+    align-items: center;
+    padding: 10px 20px;
+    z-index: 1000;
+    text-decoration: none;
+    box-shadow: 2px 2px 10px rgba(0,0,0,0.2);
+    transition: transform 0.3s;
+}
+
+.whatsapp-float:hover {
+    transform: scale(1.1);
+    background-color: #128c7e;
+}
+
+.whatsapp-float img {
+    width: 25px;
+    margin-right: 10px;
+}
+
+.whatsapp-float span {
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+/* Ajuste Responsivo para Celular */
+@media (max-width: 600px) {
+    .flex-top { flex-direction: column; text-align: center; gap: 5px; }
+    .top-contacts a { margin: 0 10px; }
+    .whatsapp-float span { display: none; } /* No celular fica só o ícone */
+    .whatsapp-float { padding: 15px; border-radius: 50%; }
+}
+
+.card:hover { box-shadow: 0 10px 20px rgba(0,0,0,0.1); }
+
+.img-placeholder { height: 200px; background: #eee; }
+
+.card-info { padding: 20px; }
+
+.price { display: block; color: var(--azul); font-weight: bold; margin: 15px 0; }
+
+.btn-card { width: 100%; padding: 10px; border: 1px solid var(--azul); background: none; color: var(--azul);
+
+cursor: pointer; font-weight: bold; transition: 0.3s; }
+
+.btn-card:hover { background: var(--azul); color: white; }
